@@ -2,7 +2,7 @@
 Tester: ____  Phone: ____  Chrome version: ____
 
 1. **First online visit** – open the site, wait about 10 s. Expect: app loads; the header shows "✓ Works offline" (DevTools: Application › Service Workers shows "activated", Cache Storage has one `phylab-…` cache).
-2. **Install** – tap "⤓ Install app" (or Chrome menu › Install app). Expect: icon on home screen; opens full-screen without browser bars.
+2. **Install** – tap "Install app" (or Chrome menu › Install app). Expect: icon on home screen; opens full-screen without browser bars.
 3. **Offline open** – turn on airplane mode, open the installed app. Expect: home screen and all 9 experiments open; trainer opens.
 4. **Offline refresh** – pull to refresh / close and reopen. Expect: no dino page; same content. Open `…/experiments/simple-pendulum-g/` while offline: it loads.
 5. **Save offline** – open Simple pendulum › Record, type readings, set Exp. No. and date. Expect: "Saved" status; close and reopen app offline: readings are still there. Print preview works.

@@ -1,5 +1,5 @@
 /* Phylab service worker. The cache name is stamped from index.html by tools/build-seo-pages.js, so every release is a new cache. */
-const V='phylab-bddbb7bf',CORE=['./','index.html','offline.html','manifest.webmanifest','favicon.svg','icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png'];
+const V='phylab-2348b995',CORE=['./','index.html','offline.html','manifest.webmanifest','favicon.svg','icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(V);
 await c.addAll(CORE.map(u=>new Request(u,{cache:'reload'})));/* core must succeed, otherwise the install fails and the old version stays */
 try{const t=await(await fetch('sitemap.xml',{cache:'reload'})).text(),b=new URL('./',self.location).href;/* guide pages are best-effort */
